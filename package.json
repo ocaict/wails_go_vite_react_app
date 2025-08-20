@@ -1,0 +1,13 @@
+{
+  "name": "myproject",
+  "version": "1.0.0",
+  "description": "## About",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wails dev",
+    "build": "wails build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
